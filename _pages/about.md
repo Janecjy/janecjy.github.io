@@ -25,7 +25,7 @@ redirect_from:
 <div class="card-num">Thrust 1</div>
 <h3>Representing latent workload and system dynamics</h3>
 <p>Build compact learned representations that recover workload and system state that raw measurements hide.</p>
-<div class="tags"><a class="tag" href="{{ '/publications/#tardis' | relative_url }}">TARDIS</a><a class="tag" href="{{ '/publications/#unum' | relative_url }}">UNUM</a><span class="tag tag-more">More to come</span></div>
+<div class="tags"><a class="tag" href="{{ '/publications/#tardis' | relative_url }}">TARDIS</a><a class="tag" href="{{ '/publications/#unum' | relative_url }}">UNUM</a></div>
 </div>
 <div class="card">
 <div class="card-num">Thrust 2</div>
